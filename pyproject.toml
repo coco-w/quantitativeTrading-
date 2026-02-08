@@ -1,0 +1,13 @@
+[project]
+name = "quantitativetrading"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "akshare>=1.18.0",
+    "numpy>=1.22",
+    "openpyxl>=3.1",
+    "pandas>=1.5",
+    "tabulate>=0.9",
+]
